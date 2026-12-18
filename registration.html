@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7ff">
+  <meta name="description" content="Register as a student at Greenfield Academy.">
+  <title>Student Registration — Greenfield Academy</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1d2b45;
+      --muted: #68768d;
+      --navy: #263d72;
+      --blue: #5d72d7;
+      --canvas: #f4f7ff;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--canvas);
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      margin: 0;
+      background:
+        radial-gradient(circle at 12% 20%, rgba(197, 211, 255, 0.72), transparent 24rem),
+        radial-gradient(circle at 88% 82%, rgba(209, 233, 224, 0.62), transparent 25rem),
+        var(--canvas);
+    }
+
+    .wrap {
+      width: min(1120px, calc(100% - 48px));
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      min-height: 88px;
+      align-items: center;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--navy);
+      font-size: 1.08rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 43px;
+      height: 43px;
+      place-items: center;
+      border-radius: 14px;
+      background: var(--navy);
+      color: #fff;
+      box-shadow: 0 10px 24px rgba(38, 61, 114, 0.18);
+    }
+
+    .brand-mark svg { width: 25px; height: 25px; }
+
+    main { padding: 40px 0 80px; }
+
+    .registration {
+      width: min(100%, 660px);
+      margin: 0 auto;
+      padding: clamp(24px, 5vw, 48px);
+      border: 1px solid rgba(38, 61, 114, 0.08);
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.88);
+      box-shadow: 0 24px 70px rgba(38, 61, 114, 0.1);
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--blue);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(2rem, 6vw, 3rem);
+      letter-spacing: -0.06em;
+    }
+
+    .intro {
+      margin: 0 0 28px;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    form { display: grid; gap: 18px; }
+
+    .field { display: grid; gap: 7px; }
+
+    label {
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    input, select {
+      width: 100%;
+      min-height: 48px;
+      padding: 11px 13px;
+      border: 1px solid #d5dceb;
+      border-radius: 10px;
+      background: #fff;
+      color: var(--ink);
+      font: inherit;
+    }
+
+    input:focus, select:focus {
+      border-color: var(--blue);
+      outline: 3px solid rgba(93, 114, 215, 0.18);
+    }
+
+    .submit-button {
+      display: inline-flex;
+      min-height: 50px;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      margin-top: 4px;
+      padding: 12px 20px;
+      border: 0;
+      border-radius: 11px;
+      background: var(--navy);
+      color: #fff;
+      cursor: pointer;
+      font: inherit;
+      font-weight: 700;
+      transition: background-color 160ms ease, transform 160ms ease;
+    }
+
+    .submit-button:hover {
+      transform: translateY(-1px);
+      background: var(--blue);
+    }
+
+    .submit-button:focus-visible {
+      outline: 3px solid var(--blue);
+      outline-offset: 4px;
+    }
+
+    .submit-button svg { width: 19px; height: 19px; }
+
+    .form-status {
+      min-height: 1.5em;
+      margin: 0;
+      color: var(--navy);
+      font-size: 0.92rem;
+      line-height: 1.5;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 24px;
+      color: var(--navy);
+      font-weight: 700;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    @media (max-width: 620px) {
+      .wrap { width: min(100% - 32px, 560px); }
+      header { min-height: 76px; }
+      main { padding: 28px 0 56px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="index.html" aria-label="Greenfield Academy home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M3 9.2 12 4l9 5.2-9 5.1L3 9.2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+          <path d="M6.5 11v4.7c2.9 2.2 8.1 2.2 11 0V11M21 9.5v6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      Greenfield Academy
+    </a>
+  </header>
+
+  <main class="wrap">
+    <section class="registration" aria-labelledby="registration-title">
+      <p class="eyebrow">Your next chapter</p>
+      <h1 id="registration-title">Student registration</h1>
+      <p class="intro">Share a few details to get started with Greenfield Academy.</p>
+      <form id="registration-form">
+        <div class="field">
+          <label for="student-name">Student name</label>
+          <input id="student-name" name="studentName" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="grade">Grade level</label>
+          <select id="grade" name="grade" required>
+            <option value="" selected disabled>Select a grade</option>
+            <option value="kindergarten">Kindergarten</option>
+            <option value="elementary">Elementary school</option>
+            <option value="middle">Middle school</option>
+            <option value="high">High school</option>
+          </select>
+        </div>
+        <button class="submit-button" type="submit">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 12.5 9.2 17 19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Submit registration
+        </button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+      <a class="back-link" href="index.html">← Back to welcome page</a>
+    </section>
+  </main>
+
+  <script>
+    const form = document.getElementById("registration-form");
+    const status = document.getElementById("form-status");
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      status.textContent = "Your details are complete. Online submission is not connected yet, so no information has been sent.";
+    });
+  </script>
+</body>
+</html>

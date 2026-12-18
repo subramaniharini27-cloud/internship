@@ -117,6 +117,36 @@
       line-height: 1.75;
     }
 
+    .register-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 32px;
+      padding: 14px 22px;
+      border: 0;
+      border-radius: 12px;
+      background: var(--navy);
+      color: #fff;
+      box-shadow: 0 12px 26px rgba(38, 61, 114, 0.2);
+      font: inherit;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background-color 160ms ease, transform 160ms ease;
+    }
+
+    .register-link:hover {
+      transform: translateY(-2px);
+      background: var(--blue);
+    }
+
+    .register-link:focus-visible {
+      outline: 3px solid var(--blue);
+      outline-offset: 4px;
+    }
+
+    .register-link svg { width: 20px; height: 20px; }
+
     @media (max-width: 620px) {
       .wrap { width: min(100% - 32px, 560px); }
       header { min-height: 76px; }
@@ -144,6 +174,12 @@
       <div class="eyebrow">Welcome students</div>
       <h1 id="welcome-title">Hello, <span>future scholar.</span></h1>
       <p>We are excited to welcome you to Greenfield Academy, where every day brings new opportunities to learn, grow, and discover your potential.</p>
+      <a class="register-link" href="registration.html">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M15 19v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 3 17.5V19m6-9a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm9-1v6m-3-3h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Register as a student
+      </a>
     </section>
   </main>
 </body>
