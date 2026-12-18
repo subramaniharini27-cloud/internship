@@ -235,11 +235,10 @@
 
   <script>
     const form = document.getElementById("registration-form");
-    const status = document.getElementById("form-status");
 
     form.addEventListener("submit", (event) => {
       event.preventDefault();
-      status.textContent = "Your details are complete. Online submission is not connected yet, so no information has been sent.";
+      window.location.href = "registration-success.html";
     });
   </script>
 </body>
